@@ -1,0 +1,15 @@
+import mann
+print("✅ Импорт прошел успешно")
+p = mann.Player("Тест", 1000)
+print(f"✅ Игрок: {p}")
+c1 = mann.Chipka(50, "красный")
+c2 = mann.Chipka(30, "синий")
+c3 = c1 + c2
+print(f"✅ Фишки: {c1} + {c2} = {c3}")
+g = mann.Gus("Гусь", 5)
+print(f"✅ Гусь: {g}, крик: {g.gaga()}")
+k = mann.Kazino()
+k.noviy_igrok("Игрок", 500)
+k.noviy_gus(g)
+print(f"✅ Казино: {len(k.igroki)} игроков, {len(k.gusi)} гусей")
+print("\n🎉 ВСЕ ТЕСТЫ ПРОЙДЕНЫ!")
